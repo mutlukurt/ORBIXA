@@ -7,8 +7,8 @@ import { useRef, useEffect, useState } from "react";
 // Count Up Animation helper component
 function Counter({ value, duration = 2 }: { value: number; duration?: number }) {
   const [count, setCount] = useState(0);
-  const ref = useRef(null);
-  const isInView = useInView(ref, { once: true, margin: "-100px" });
+  const ref = useRef<HTMLSpanElement>(null);
+  const isInView = useInView(ref, { once: true, amount: "some" });
 
   useEffect(() => {
     if (isInView) {
@@ -29,7 +29,7 @@ function Counter({ value, duration = 2 }: { value: number; duration?: number }) 
     }
   }, [isInView, value, duration]);
 
-  return <span ref={ref}>{count}</span>;
+  return <span ref={ref} style={{ display: "inline-block" }}>{count}</span>;
 }
 
 export default function About() {
