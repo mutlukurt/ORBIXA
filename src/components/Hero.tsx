@@ -5,6 +5,7 @@ import dynamic from "next/dynamic";
 import { motion, useScroll, useTransform, useMotionValueEvent } from "framer-motion";
 import { ArrowRight, ArrowUpRight } from "lucide-react";
 import Image from "next/image";
+import heroMannequin from "@/assets/hero_mannequin_clean.webp";
 
 const MobileMenu = dynamic(() => import("./MobileMenu"), { ssr: false });
 export default function Hero() {
@@ -274,7 +275,7 @@ export default function Hero() {
               }}
             >
               <Image
-                src="/images/hero_mannequin_clean.webp"
+                src={heroMannequin}
                 alt="ORBIXA Spatial Mannequin Cutout"
                 fill
                 sizes="(max-width: 768px) 100vw, 50vw"
@@ -284,7 +285,8 @@ export default function Hero() {
                   position: "absolute",
                   inset: 0,
                 }}
-                priority
+                preload
+                placeholder="blur"
               />
             </motion.div>
           </motion.div>
