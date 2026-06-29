@@ -286,7 +286,7 @@ export default function Hero() {
                   inset: 0,
                 }}
                 preload
-                placeholder="blur"
+                loading="eager"
               />
             </motion.div>
           </motion.div>
