@@ -5,7 +5,20 @@
 </p>
 
 <p align="center">
-  <img src="public/images/hero_mannequin_clean.webp" alt="ORBIXA Hero" width="280" />
+  <a href="https://orbixa-phi.vercel.app/" target="_blank"><img src="public/images/hero_mannequin_clean.webp" alt="ORBIXA Hero" width="280" /></a>
+</p>
+
+<p align="center">
+  <a href="https://orbixa-phi.vercel.app/" target="_blank"><strong>https://orbixa-phi.vercel.app/</strong></a>
+</p>
+
+<p align="center">
+  <a href="https://orbixa-phi.vercel.app/"><img alt="Live Demo" src="https://img.shields.io/badge/LIVE_DEMO-Click_to_Visit-000000?style=for-the-badge&logo=vercel&logoColor=white"/></a>
+  <img alt="Next.js" src="https://img.shields.io/badge/Next.js-16.2.9-000000?style=for-the-badge&logo=next.js&logoColor=white"/>
+  <img alt="React" src="https://img.shields.io/badge/React-19.2.4-61DAFB?style=for-the-badge&logo=react&logoColor=black"/>
+  <img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-5.x-3178C6?style=for-the-badge&logo=typescript&logoColor=white"/>
+  <img alt="Framer Motion" src="https://img.shields.io/badge/Framer_Motion-12.x-EF008C?style=for-the-badge&logo=framer&logoColor=white"/>
+  <img alt="Lighthouse" src="https://img.shields.io/badge/Lighthouse_Mobile-97_98-00C896?style=for-the-badge&logo=googlechrome&logoColor=white"/>
 </p>
 
 ---
